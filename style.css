@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--bg-color);
+  transition: background 0.3s;
+}
+
+.light {
+  --bg-color: #f3f3f3;
+  --calc-bg: #fff;
+  --button-bg: #e0e0e0;
+  --text-color: #000;
+  --highlight: #4caf50;
+}
+
+.dark {
+  --bg-color: #1e1e1e;
+  --calc-bg: #2c2c2c;
+  --button-bg: #444;
+  --text-color: #fff;
+  --highlight: #76ff03;
+}
+
+.calculator {
+  background: var(--calc-bg);
+  color: var(--text-color);
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.top-bar {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+#display {
+  width: 95%;
+  height: 50px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 5px;
+  color: #000;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  background: var(--button-bg);
+  cursor: pointer;
+  color: var(--text-color);
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #c5c5c5;
+}
+
+.equal {
+  grid-column: span 2;
+  background: var(--highlight);
+  color: white;
+}
+
+.history {
+  max-height: 100px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.history ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.history li {
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
